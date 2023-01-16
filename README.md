@@ -2,9 +2,9 @@
 WordPress plugin to integrate the Add to Calendar Button with WordPress CMS systems.
 
 ## Workflow
-The dev branch gets automatically deployed to the https://atcb-wp-playground.azurewebsites.net/ playground.
+The dev branch gets automatically deployed to the [atcb Playground](https://atcb-wp-playground.azurewebsites.net/).
 
-The main branch gets automatically deployed to the WordPress Plugin Directory.
+The main branch gets automatically deployed to the WordPress Plugin Directory at [wordpress.org/plugins/add-to-calendar-button/](https://wordpress.org/plugins/add-to-calendar-button/).
 
 ## License
 This plugin is licensed under the [GPLv3 license (GNU General Public License 3).](LICENSE.txt)

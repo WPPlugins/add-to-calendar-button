@@ -40,7 +40,7 @@ You place the attributes directly in the shortcode, or at the Gutenberg Block se
 = 📆 SUPPORTED EVENT TYPES =
 
 * Timed and all-day events.
-* One-time, multi-date, recurring, or fluid.
+* One-time, multi-date, recurring.
 * Most robust time zone and daylight saving management.
 * Dynamic dates (like "today + 3").
 
