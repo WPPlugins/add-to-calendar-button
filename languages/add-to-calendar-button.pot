@@ -43,3 +43,6 @@ msgstr ""
 
 msgid "Appointment"
 msgstr ""
+
+msgid "Configuration Options"
+msgstr ""

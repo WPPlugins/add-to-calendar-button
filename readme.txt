@@ -1,7 +1,7 @@
 === Add to Calendar Button ===
 Contributors: add2cal, jekuer
-Tags: calendar, button, date, appointment, event, link, generator, widget, component, microsoft, apple, google, outlook, teams, ical, ics, share, rsvp, add
-Stable tag: 1.0
+Tags: calendar, button, date, event, component, appointment, link, widget, ical, ics, share, rsvp
+Stable tag: 1.0.2
 Requires at least: 5.7
 Requires PHP: 7.4
 Tested up to: 6.1
@@ -14,9 +14,9 @@ Create beautiful buttons, where people can add events and appointments to their 
 
 = Make your events get saved. =
 
-This plugin lets you create beautiful buttons, where people can add events to their calendars.
+This WordPress plugin lets you create beautiful buttons with calendar links, where people can add events to their calendars.
 
-All of this with just a few clicks and highly customizable.
+All of this with just a few clicks and highly customizable, using the popular Add to Calendar Button script (v2.0.2).
 
 Check out the official website for a comprehensive demo and overview: [add-to-calendar-button.com](https://add-to-calendar-button.com).
 
@@ -68,7 +68,7 @@ After installing and activating the plugin, you can directly start using the but
 
 This plugin is licensed under the GPLv3 license (GNU General Public License 3).
 
-However, mind that the script to actually generate the Add to Calendar Button uses the Elastic License 2.0 (ELv2)!
+However, mind that the script to actually generate the Add to Calendar Button uses the [Elastic License 2.0 (ELv2)](https://github.com/add2cal/add-to-calendar-button/blob/main/LICENSE.txt)!
 
 This usually comes with no restrictions for you, but it forbids you to rework the core script and provide the product (generating an add-to-calendar-button) to others as a managed service.
 
@@ -117,9 +117,14 @@ If the problem is not related to the WordPress integration, but rather the butto
 2. Add to Calendar Buttons can take all kinds of styles.
 
 == Changelog ==
-### Version 1
 
-- v1.0 : initial release with add-to-calendar-button script v2.0.0
+= 1.0 =
+* initial release with add-to-calendar-button script v2.0
+
+== Upgrade Notice ==
+
+= 1.0 =
+* initial release.
 
 --------
 
