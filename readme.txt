@@ -1,7 +1,7 @@
 === Add to Calendar Button ===
 Contributors: add2cal, jekuer
 Tags: calendar, button, date, event, component, appointment, link, widget, ical, ics, share, rsvp
-Stable tag: 1.0.2
+Stable tag: 1.1.0
 Requires at least: 5.7
 Requires PHP: 7.4
 Tested up to: 6.1
@@ -16,7 +16,7 @@ Create beautiful buttons, where people can add events and appointments to their 
 
 This WordPress plugin lets you create beautiful buttons with calendar links, where people can add events to their calendars.
 
-All of this with just a few clicks and highly customizable, using the popular Add to Calendar Button script (v2.0.2).
+All of this with just a few clicks and highly customizable, using the popular Add to Calendar Button script (v2.1.0).
 
 Check out the official website for a comprehensive demo and overview: [add-to-calendar-button.com](https://add-to-calendar-button.com).
 
@@ -94,13 +94,15 @@ In doubt, simply ask us 🙂.
 
 = How can I configure the button? =
 
-Have a look at the [official documentation by clicking here](https://github.com/add2cal/add-to-calendar-button/blob/main/DOCS.md). It holds all the information necessary.
+Have a look at the [official documentation by clicking here](https://add-to-calendar-button.com/en/configuration). It holds all the information necessary.
 
 = Can I adjust the look of the button? =
 
 Yes, you can.
 
-Have a look at the [official documentation by clicking here](https://github.com/add2cal/add-to-calendar-button/blob/main/DOCS.md). It holds all the information necessary.
+First of all, there are a lot of easy to access options for the most common cases, documented at the [official documentation](https://add-to-calendar-button.com/en/configuration).
+
+In case you want to go even further with customizing the look of the Add to Calendar Button, you have multiple expert options. They are described in detail at the [advanced usage section of the documentation](https://add-to-calendar-button.com/en/advanced-use).
 
 = I have a problem. How can I get help? =
 
@@ -117,6 +119,10 @@ If the problem is not related to the WordPress integration, but rather the butto
 2. Add to Calendar Buttons can take all kinds of styles.
 
 == Changelog ==
+
+= 1.1 =
+* updating add-to-calendar-button script  to v2.1
+* Romanian language support
 
 = 1.0 =
 * initial release with add-to-calendar-button script v2.0
