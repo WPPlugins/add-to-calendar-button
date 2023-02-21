@@ -1,7 +1,7 @@
 === Add to Calendar Button ===
 Contributors: add2cal, jekuer
-Tags: calendar, button, date, event, component, appointment, link, widget, ical, ics, share, rsvp
-Stable tag: 1.1.0
+Tags: calendar, button, date, event, widget, appointment, link, ical, ics, share, rsvp, component
+Stable tag: 1.1.1
 Requires at least: 5.7
 Requires PHP: 7.4
 Tested up to: 6.1
@@ -16,7 +16,7 @@ Create beautiful buttons, where people can add events and appointments to their 
 
 This WordPress plugin lets you create beautiful buttons with calendar links, where people can add events to their calendars.
 
-All of this with just a few clicks and highly customizable, using the popular Add to Calendar Button script (v2.1.0).
+All of this with just a few clicks and highly customizable, using the popular Add to Calendar Button script (v2.1.2).
 
 Check out the official website for a comprehensive demo and overview: [add-to-calendar-button.com](https://add-to-calendar-button.com).
 
@@ -94,15 +94,15 @@ In doubt, simply ask us 🙂.
 
 = How can I configure the button? =
 
-Have a look at the [official documentation by clicking here](https://add-to-calendar-button.com/en/configuration). It holds all the information necessary.
+Have a look at the [official documentation by clicking here](https://add-to-calendar-button.com/configuration). It holds all the information necessary.
 
 = Can I adjust the look of the button? =
 
 Yes, you can.
 
-First of all, there are a lot of easy to access options for the most common cases, documented at the [official documentation](https://add-to-calendar-button.com/en/configuration).
+First of all, there are a lot of easy to access options for the most common cases, documented at the [official documentation](https://add-to-calendar-button.com/configuration).
 
-In case you want to go even further with customizing the look of the Add to Calendar Button, you have multiple expert options. They are described in detail at the [advanced usage section of the documentation](https://add-to-calendar-button.com/en/advanced-use).
+In case you want to go even further with customizing the look of the Add to Calendar Button, you have multiple expert options. They are described in detail at the [advanced usage section of the documentation](https://add-to-calendar-button.com/advanced-use).
 
 = I have a problem. How can I get help? =
 

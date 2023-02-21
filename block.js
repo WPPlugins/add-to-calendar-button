@@ -131,7 +131,7 @@ registerBlockType( 'add-to-calendar/button', {
 						'a',
 						{
 							target: '_blank',
-							href: 'https://github.com/add2cal/add-to-calendar-button/blob/main/DOCS.md',
+							href: 'https://add-to-calendar-button.com/' + languageSlug + 'configuration',
 						},
 						window.atcbI18nObj.help + '.'
 					)
