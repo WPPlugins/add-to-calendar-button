@@ -27,15 +27,17 @@ const editorAttr = {
 const defaultEventName = window.atcbI18nObj.default.title;
 const defaultEventLocation = window.atcbI18nObj.default.location;
 const defaultLanguage = ( function () {
-	if ( language != 'en' && language != '' ) {
+	const supportedLanguages = ['en', 'de', 'nl', 'fr', 'es', 'pt', 'tr', 'zh', 'ar', 'hi', 'pl', 'ro', 'id', 'no', 'fi', 'sv', 'cs', 'ja', 'it', 'ko', 'vi'];
+	if ( language != 'en' && language != '' && supportedLanguages.includes(language) ) {
 		return ' language="' + language + '"';
 	}
 	return '';
 } )();
 
-// defining a language slug for external websites (not used yet)
+// defining a language slug for external websites
 const languageSlug = ( function () {
-	if ( language != 'en' && language != '' ) {
+	const supportedLanguages = ['en', 'de'];
+	if ( language != 'en' && language != '' && supportedLanguages.includes(language) ) {
 		return language + '/';
 	}
 	return '';

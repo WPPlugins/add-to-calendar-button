@@ -3,7 +3,7 @@
  * Plugin Name:       Add to Calendar Button
  * Plugin URI:        https://add-to-calendar-button.com
  * Description:       Create beautiful buttons, where people can add events to their calendars.
- * Version:           1.1.3
+ * Version:           1.2.0
  * Requires at least: 5.7
  * Requires PHP:      7.4
  * Author:            Jens Kuerschner
@@ -34,8 +34,8 @@ others as a managed service.
 */
 
 
-$parentScriptVersion = '2.1.4';
-$pluginVersion = '1.1.3';
+$parentScriptVersion = '2.2.0';
+$pluginVersion = '1.2.0';
 
 // load button script
 function atcb_enqueue_script() {
@@ -102,7 +102,8 @@ function pluginDetailsLinks($links, $file) {
   if ($file == basename(dirname(__FILE__)) . '/' . basename(__FILE__)) {
     $locale = get_Locale();
     $language = explode( '_', $locale )[0];
-    if ($language == 'en' or $language != 'de') {
+    $supportedLanguages = ['en', 'de'];
+    if ($language == 'en' or !in_array($language, $supportedLanguages)) {
       $language = '';
     } else {
       $language .= '/';
