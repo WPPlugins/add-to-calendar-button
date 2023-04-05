@@ -63,12 +63,15 @@ function parseAttributes( str ) {
 	let match;
 	const attributes = {};
 	while ( ( match = pattern.exec( str ) ) !== null ) {
-		if ( match[ 3 ] ) {
-			attributes[ match[ 1 ] ] = match[ 3 ];
-		} else if ( match[ 2 ] ) {
-			attributes[ match[ 1 ] ] = match[ 2 ];
-		} else {
-			attributes[ match[ 1 ] ] = "true";
+		// parsing the attributes, except for the style attribute, which cannot be used and would throw an error
+		if (match[ 1 ] !== 'style') {
+			if ( match[ 3 ] ) {
+				attributes[ match[ 1 ] ] = match[ 3 ];
+			} else if ( match[ 2 ] ) {
+				attributes[ match[ 1 ] ] = match[ 2 ];
+			} else {
+				attributes[ match[ 1 ] ] = "true";
+			}
 		}
 	}
 	return attributes;
