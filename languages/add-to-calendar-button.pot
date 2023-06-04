@@ -26,6 +26,15 @@ msgstr ""
 msgid "Attributes"
 msgstr ""
 
+msgid "Name"
+msgstr ""
+
+msgid "Options"
+msgstr ""
+
+msgid "Other attributes"
+msgstr ""
+
 msgid "Click here for documentation"
 msgstr ""
 

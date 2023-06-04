@@ -3,7 +3,7 @@
  * Plugin Name:       Add to Calendar Button
  * Plugin URI:        https://add-to-calendar-button.com
  * Description:       Create beautiful buttons, where people can add events to their calendars.
- * Version:           1.2.9
+ * Version:           1.3.0
  * Requires at least: 5.7
  * Requires PHP:      7.4
  * Author:            Jens Kuerschner
@@ -33,14 +33,13 @@ provide the product (generating an add-to-calendar-button) to
 others as a managed service.
 */
 
-
-$parentScriptVersion = '2.2.9';
-$pluginVersion = '1.2.9';
+// DEFINE CONSTANTS
+define( 'ATCB_SCRIPT_VERSION', '2.2.9' );
+define( 'ATCB_PLUGIN_VERSION', '1.3.0' );
 
 // load button script
 function atcb_enqueue_script() {
-  global $parentScriptVersion;
-  wp_enqueue_script( 'add-to-calendar-button', plugins_url('lib/atcb.js', __FILE__), '', $parentScriptVersion, true );
+  wp_enqueue_script( 'add-to-calendar-button', plugins_url('lib/atcb.js', __FILE__), '', ATCB_SCRIPT_VERSION, true );
 }
 // ...on the website
 add_action( 'wp_enqueue_scripts', 'atcb_enqueue_script' );
@@ -64,9 +63,8 @@ add_shortcode( 'add-to-calendar-button', 'atcb_shortcode_func' );
 
 // define Gutenberg block
 function atcb_register_block() {
-	global $pluginVersion;
   // register the block script
-  wp_register_script( 'atcb-block', plugins_url('block.js', __FILE__), array('wp-blocks', 'wp-block-editor', 'wp-element'), $pluginVersion, true );
+  wp_register_script( 'atcb-block', plugins_url('block.js', __FILE__), array('wp-blocks', 'wp-block-editor', 'wp-element'), ATCB_PLUGIN_VERSION, true );
   // register the actual block
   register_block_type( 'add-to-calendar/button', array('editor_script' => 'atcb-block') );
   // add i18n
@@ -90,6 +88,9 @@ function atcb_register_block() {
         'k4' => __("Appointment", 'add-to-calendar-button')
       ],
       'label' => __("Attributes", 'add-to-calendar-button'),
+      'label_name' => __("Name", 'add-to-calendar-button'),
+      'label_options' => __("Calendar options", 'add-to-calendar-button'),
+      'label_others' => __("Other attributes", 'add-to-calendar-button'),
       'help' => __("Click here for documentation", 'add-to-calendar-button'),
       'note' => __("Mind that the interaction with the button is blocked in edit mode", 'add-to-calendar-button')
     ]
@@ -98,7 +99,7 @@ function atcb_register_block() {
 add_action( 'init', 'atcb_register_block' );
 
 // set custom plugin links
-function pluginDetailsLinks($links, $file) {
+function atcbPluginDetailsLinks($links, $file) {
   if ($file == basename(dirname(__FILE__)) . '/' . basename(__FILE__)) {
     $locale = get_Locale();
     $language = explode( '_', $locale )[0];
@@ -112,4 +113,4 @@ function pluginDetailsLinks($links, $file) {
   }
   return $links;
 }
-add_filter('plugin_row_meta', 'pluginDetailsLinks', 10, 2);
+add_filter('plugin_row_meta', 'atcbPluginDetailsLinks', 10, 2);

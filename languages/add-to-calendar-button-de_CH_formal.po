@@ -4,7 +4,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/add-to-calendar-"
 "button\n"
 "POT-Creation-Date: 2023-01-05 10:23+0100\n"
-"PO-Revision-Date: 2023-01-16 22:02+0100\n"
+"PO-Revision-Date: 2023-05-26 17:25+0200\n"
 "Last-Translator: Jens Kuerschner <mail@add-to-calendar-pro.com>\n"
 "Language-Team: \n"
 "Language: de_CH\n"
@@ -29,6 +29,15 @@ msgstr "World Wide Web"
 
 msgid "Attributes"
 msgstr "Attribute"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Calendar options"
+msgstr "Kalender-Optionen"
+
+msgid "Other attributes"
+msgstr "Andere Attribute"
 
 msgid "Click here for documentation"
 msgstr "Klicken Sie hier, um die Dokumentation zu öffnen"

@@ -1,7 +1,7 @@
 === Add to Calendar Button ===
 Contributors: add2cal, jekuer
 Tags: calendar, button, date, event, widget, appointment, link, ical, ics, share, rsvp, component
-Stable tag: 1.2.9
+Stable tag: 1.3.0
 Requires at least: 5.7
 Requires PHP: 7.4
 Tested up to: 6.2
@@ -121,6 +121,10 @@ If the problem is not related to the WordPress integration, but rather the butto
 2. Add to Calendar Buttons can take all kinds of styles.
 
 == Changelog ==
+
+= 1.3 =
+* moved name and options out of the attributes input. Select multiple in the list by holding the ctrl key. Alternatively, you can still overwrite it with the "others" field
+* making it more robust against other plugins using similar names
 
 = 1.2 =
 * updating add-to-calendar-button script  to v2.2
