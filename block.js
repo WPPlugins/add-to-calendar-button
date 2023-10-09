@@ -4,6 +4,10 @@
 	const { createElement } = wp.element;
 	const atcbLanguage = window.atcbI18nObj.language;
 
+	const allowedFields = [
+    "proKey", "options", "name", "description", "startDate", "startTime", "endDate", "endTime", "timeZone", "location", "status", "sequence", "uid", "availability", "organizer", "attendee", "dates", "recurrence", "recurrence_interval", "recurrence_until", "recurrence_count", "recurrence_byDay", "recurrence_byMonthDay", "recurrence_byMonth", "recurrence_weekstart", "subscribe", "icsFile", "iCalFileName", "created", "updated", "buttonStyle", "inline", "customCss", "buttonsList", "label", "trigger", "listStyle", "hideBackground", "hideIconButton", "hideIconList", "hideIconModal", "hideTextLabelButton", "hideTextLabelList", "hideCheckmark", "size", "lightMode", "language", "customLabels", "images", "hideRichData", "identifier", "bypassWebViewCheck", "hideBranding", "debug", "ty", "rsvp", "inlineRsvp", "blockInteraction", "triggerElement", "keyboardTrigger", "styleLight", "styleDark", "disabled", "hidden", "pastDateHandling", "hideButton", "cspnonce", "proxy", "forceOverlay"
+  ];
+
 	// preparing a dynamic date in the future for the default values
 	const atcbDefaultDate = (function () {
 		const today = new Date();
@@ -20,16 +24,13 @@
 	const atcbEditorAttr = {
 		debug: true,
 		blockInteraction: true,
-		style: {
-			display: 'flex',
-		},
 	};
 
 	// defining the default event strings
 	const atcbDefaultEventName = window.atcbI18nObj.default.title;
 	const atcbDefaultEventLocation = window.atcbI18nObj.default.location;
 	const atcbDefaultLanguage = ( function () {
-		const supportedLanguages = ['en', 'de', 'nl', 'fr', 'es', 'pt', 'tr', 'zh', 'ar', 'hi', 'pl', 'ro', 'id', 'no', 'fi', 'sv', 'cs', 'ja', 'it', 'ko', 'vi'];
+		const supportedLanguages = ['en', 'de', 'nl', 'fa', 'fr', 'es', 'et', 'pt', 'tr', 'zh', 'ar', 'hi', 'pl', 'ro', 'id', 'no', 'fi', 'sv', 'cs', 'ja', 'it', 'ko', 'vi'];
 		if ( atcbLanguage != 'en' && atcbLanguage != '' && supportedLanguages.includes(atcbLanguage) ) {
 			return ' language="' + atcbLanguage + '"';
 		}
@@ -66,8 +67,8 @@
 		let match;
 		const attributes = {};
 		while ( ( match = pattern.exec( others ) ) !== null ) {
-			// parsing the attributes, except for the style attribute, which cannot be used and would throw an error
-			if (match[ 1 ] !== 'style') {
+			// parsing the attributes, except for unkown attribute, which cannot be used and would even throw an error in some cases (e.g. style)
+			if ( match[ 1 ] !== undefined && allowedFields.includes(match[ 1 ]) ) {
 				if ( match[ 3 ] ) {
 					attributes[ match[ 1 ] ] = match[ 3 ];
 				} else if ( match[ 2 ] ) {

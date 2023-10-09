@@ -3,7 +3,7 @@
  * Plugin Name:       Add to Calendar Button
  * Plugin URI:        https://add-to-calendar-button.com
  * Description:       Create beautiful buttons, where people can add events to their calendars.
- * Version:           1.4.1
+ * Version:           1.5.0
  * Requires at least: 5.7
  * Requires PHP:      7.4
  * Author:            Jens Kuerschner
@@ -34,8 +34,8 @@ others as a managed service.
 */
 
 // DEFINE CONSTANTS
-define( 'ATCB_SCRIPT_VERSION', '1.4.1' );
-define( 'ATCB_PLUGIN_VERSION', '1.4.1' );
+define( 'ATCB_SCRIPT_VERSION', '1.4.3' );
+define( 'ATCB_PLUGIN_VERSION', '1.5.0' );
 
 // load button script
 function atcb_enqueue_script() {
@@ -48,11 +48,23 @@ add_action( 'admin_enqueue_scripts', 'atcb_enqueue_script' );
 
 // define shortcode
 function atcb_shortcode_func( $atts ) {
+  $allowedFields = [
+    "proKey", "options", "name", "description", "startDate", "startTime", "endDate", "endTime", "timeZone", "location", "status", "sequence", "uid", "availability", "organizer", "attendee", "dates", "recurrence", "recurrence_interval", "recurrence_until", "recurrence_count", "recurrence_byDay", "recurrence_byMonthDay", "recurrence_byMonth", "recurrence_weekstart", "subscribe", "icsFile", "iCalFileName", "created", "updated", "buttonStyle", "inline", "customCss", "buttonsList", "label", "trigger", "listStyle", "hideBackground", "hideIconButton", "hideIconList", "hideIconModal", "hideTextLabelButton", "hideTextLabelList", "hideCheckmark", "size", "lightMode", "language", "customLabels", "images", "hideRichData", "identifier", "bypassWebViewCheck", "hideBranding", "debug", "ty", "rsvp", "inlineRsvp", "blockInteraction", "triggerElement", "keyboardTrigger", "styleLight", "styleDark", "disabled", "hidden", "pastDateHandling", "hideButton", "cspnonce", "proxy", "forceOverlay"
+  ];
+  
     $output = '<add-to-calendar-button';
     foreach ( $atts as $key => $value ) {
       if ( is_numeric($key) ) {
+        // do not process any unknown attributes to prevent XSS
+        if ( !in_array($value, $allowedFields) ) {
+          continue;
+        }
         $output .= ' ' . esc_attr( $value );
       } else {
+        // do not process any unknown attributes to prevent XSS
+        if ( !in_array($key, $allowedFields) ) {
+          continue;
+        }
         $output .= ' ' . esc_attr( $key ) . '="' . esc_attr( $value ) . '"';
       }
     }

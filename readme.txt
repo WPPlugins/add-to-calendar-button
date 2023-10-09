@@ -1,7 +1,7 @@
 === Add to Calendar Button ===
 Contributors: add2cal, jekuer
 Tags: calendar, button, date, event, widget, appointment, link, ical, ics, share, rsvp, component
-Stable tag: 1.4.1
+Stable tag: 1.5.0
 Requires at least: 5.7
 Requires PHP: 7.4
 Tested up to: 6.3
@@ -16,7 +16,7 @@ Create beautiful buttons, where people can add events and appointments to their 
 
 This WordPress plugin lets you create beautiful buttons with calendar links, where people can add events to their calendars.
 
-All of this with just a few clicks and highly customizable, using the popular Add to Calendar Button script (v1.4.1).
+All of this with just a few clicks and highly customizable, using the popular Add to Calendar Button script (v1.4.3).
 
 Check out the official website for a comprehensive demo and overview: [add-to-calendar-button.com](https://add-to-calendar-button.com).
 
@@ -121,6 +121,10 @@ If the problem is not related to the WordPress integration, but rather the butto
 2. Add to Calendar Buttons can take all kinds of styles.
 
 == Changelog ==
+= 1.5 =
+* security patch, preventing any injection of malicious code into the shortcode
+* please update!
+* there is only an immediate risk for you, if you allow untrusted users to create content on your site. But updating doesn't hurt anyway.
 
 = 1.4 =
 * updating add-to-calendar-button script to v1.4.1, enabling forceOverlay feature
