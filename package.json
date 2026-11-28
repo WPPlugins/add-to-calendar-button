@@ -1,0 +1,26 @@
+{
+  "name": "add-to-calendar-button-wordpress",
+  "version": "3.3.0",
+  "private": true,
+  "description": "WordPress plugin to integrate the Add to Calendar Button with WordPress CMS systems.",
+  "main": "block.js",
+  "scripts": {
+    "build": "node scripts/build-atcb-assets.mjs && webpack --mode production && npm run verify-build",
+    "start": "node scripts/build-atcb-assets.mjs && webpack --mode development --watch",
+    "verify-build": "node scripts/verify-build.mjs"
+  },
+  "author": {
+    "name": "Calendarverse GmbH",
+    "email": "mail@caldn.com",
+    "url": "https://add-to-calendar-pro.com/"
+  },
+  "devDependencies": {
+    "@babel/core": "^8.1.4",
+    "@babel/preset-env": "^8.1.4",
+    "@wordpress/dependency-extraction-webpack-plugin": "^7.2.0",
+    "add-to-calendar-button": "3.7.0",
+    "babel-loader": "^10.1.1",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.1"
+  }
+}
